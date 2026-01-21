@@ -1,0 +1,5 @@
+.env
+venv 
+venv/
+__pycache__/
+Daraz_Smartphone_Recommender.egg-info/
